@@ -1,0 +1,5 @@
+../Core/Src/MAX30102.c:36:9:max30102_write_reg	32	static
+../Core/Src/MAX30102.c:52:9:max30102_read_reg	40	static
+../Core/Src/MAX30102.c:68:9:Max30102_reset	8	static
+../Core/Src/MAX30102.c:83:6:MAX30102_Config	8	static
+../Core/Src/MAX30102.c:124:6:max30102_read_fifo	96	static

@@ -1,0 +1,10 @@
+../Core/Src/algorithm.c:101:8:my_floor	24	static
+../Core/Src/algorithm.c:121:8:my_fmod	48	static
+../Core/Src/algorithm.c:147:8:XSin	72	static
+../Core/Src/algorithm.c:181:8:XCos	16	static
+../Core/Src/algorithm.c:196:5:qsqrt	32	static
+../Core/Src/algorithm.c:227:14:EE	40	static
+../Core/Src/algorithm.c:244:6:FFT	104	static
+../Core/Src/algorithm.c:311:5:find_max_num_index	32	static
+../Core/Src/algorithm.c:338:7:dc_filter	24	static
+../Core/Src/algorithm.c:359:5:bw_filter	24	static

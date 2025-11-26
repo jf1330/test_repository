@@ -1,0 +1,6 @@
+../Core/Src/blood.c:66:6:blood_data_update	4
+../Core/Src/blood.c:99:6:blood_data_translate	12
+../Core/Src/blood.c:229:6:calculate_differentials	3
+../Core/Src/blood.c:242:6:extract_features	18
+../Core/Src/blood.c:306:7:calculate_ptt	1
+../Core/Src/blood.c:326:6:blood_Loop	2
